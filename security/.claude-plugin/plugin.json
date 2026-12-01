@@ -1,0 +1,30 @@
+{
+  "name": "agency-security",
+  "description": "Security agents from The Agency: 12 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "security"
+  ],
+  "agents": [
+    "./security-ai-generated-code-auditor.md",
+    "./security-appsec-engineer.md",
+    "./security-architect.md",
+    "./security-blockchain-security-auditor.md",
+    "./security-cloud-security-architect.md",
+    "./security-compliance-auditor.md",
+    "./security-incident-responder.md",
+    "./security-penetration-tester.md",
+    "./security-secrets-credential-engineer.md",
+    "./security-senior-secops.md",
+    "./security-threat-detection-engineer.md",
+    "./security-threat-intelligence-analyst.md"
+  ]
+}

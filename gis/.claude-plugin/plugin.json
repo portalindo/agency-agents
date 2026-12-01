@@ -1,0 +1,31 @@
+{
+  "name": "agency-gis",
+  "description": "GIS agents from The Agency: 13 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "gis"
+  ],
+  "agents": [
+    "./gis-3d-scene-developer.md",
+    "./gis-analyst.md",
+    "./gis-bim-specialist.md",
+    "./gis-cartography-designer.md",
+    "./gis-drone-reality-mapping.md",
+    "./gis-geoai-ml-engineer.md",
+    "./gis-geoprocessing-specialist.md",
+    "./gis-qa-engineer.md",
+    "./gis-solution-engineer.md",
+    "./gis-spatial-data-engineer.md",
+    "./gis-spatial-data-scientist.md",
+    "./gis-technical-consultant.md",
+    "./gis-web-gis-developer.md"
+  ]
+}

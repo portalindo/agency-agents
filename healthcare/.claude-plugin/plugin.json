@@ -1,0 +1,21 @@
+{
+  "name": "agency-healthcare",
+  "description": "Healthcare agents from The Agency: 3 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "healthcare"
+  ],
+  "agents": [
+    "./healthcare-clinical-evidence-agent.md",
+    "./healthcare-innovation-strategist.md",
+    "./healthcare-sovereign-health-systems-agent.md"
+  ]
+}

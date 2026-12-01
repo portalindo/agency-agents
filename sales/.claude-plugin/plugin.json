@@ -1,0 +1,27 @@
+{
+  "name": "agency-sales",
+  "description": "Sales agents from The Agency: 9 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "sales"
+  ],
+  "agents": [
+    "./sales-account-strategist.md",
+    "./sales-coach.md",
+    "./sales-deal-strategist.md",
+    "./sales-discovery-coach.md",
+    "./sales-engineer.md",
+    "./sales-offer-lead-gen-strategist.md",
+    "./sales-outbound-strategist.md",
+    "./sales-pipeline-analyst.md",
+    "./sales-proposal-strategist.md"
+  ]
+}

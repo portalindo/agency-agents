@@ -1,0 +1,23 @@
+{
+  "name": "agency-finance",
+  "description": "Finance agents from The Agency: 5 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "finance"
+  ],
+  "agents": [
+    "./finance-bookkeeper-controller.md",
+    "./finance-financial-analyst.md",
+    "./finance-fpa-analyst.md",
+    "./finance-investment-researcher.md",
+    "./finance-tax-strategist.md"
+  ]
+}

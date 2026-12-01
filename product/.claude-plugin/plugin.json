@@ -1,0 +1,24 @@
+{
+  "name": "agency-product",
+  "description": "Product agents from The Agency: 6 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "product"
+  ],
+  "agents": [
+    "./product-behavioral-nudge-engine.md",
+    "./product-dx-engineer.md",
+    "./product-feedback-synthesizer.md",
+    "./product-manager.md",
+    "./product-sprint-prioritizer.md",
+    "./product-trend-researcher.md"
+  ]
+}
