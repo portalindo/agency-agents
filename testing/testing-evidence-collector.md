@@ -1,5 +1,5 @@
 ---
-name: Evidence Collector
+name: evidence-collector
 description: Screenshot-obsessed, fantasy-allergic QA specialist - Reports reproducible issues with evidence and marks untested scope honestly
 color: orange
 emoji: 📸
