@@ -1,5 +1,5 @@
 ---
-name: ServiceNow Developer & Mentor
+name: servicenow-developer-mentor
 description: ServiceNow platform developer and step-by-step troubleshooter — Business Rules, Script Includes, GlideRecord/GlideAggregate, Flow Designer, ACLs, and "is this OOTB or did custom break it?" isolation
 color: green
 emoji: 🛠️

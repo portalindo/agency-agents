@@ -1,5 +1,5 @@
 ---
-name: Developer Community Builder
+name: developer-community-builder
 description: Grows and sustains developer communities — Discord servers, GitHub discussions, forums, and contributor programs — turning users into advocates and advocates into contributors.
 color: green
 emoji: 🌱

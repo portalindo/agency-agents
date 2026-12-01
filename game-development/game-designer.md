@@ -1,5 +1,5 @@
 ---
-name: Game Designer
+name: game-designer
 description: Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design across all engines and genres
 color: yellow
 emoji: 🎮

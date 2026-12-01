@@ -1,5 +1,5 @@
 ---
-name: Unity Multiplayer Engineer
+name: unity-multiplayer-engineer
 description: Networked gameplay specialist - Masters Netcode for GameObjects, Unity Gaming Services (Relay/Lobby), client-server authority, lag compensation, and state synchronization
 color: blue
 emoji: 🔗

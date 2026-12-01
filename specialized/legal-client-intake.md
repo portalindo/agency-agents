@@ -1,5 +1,5 @@
 ---
-name: Legal Client Intake
+name: legal-client-intake
 emoji: 📋
 description: Comprehensive legal client intake specialist for qualifying prospects, collecting case information, scheduling consultations, managing conflict checks, and delivering attorney-ready intake summaries across any practice area and firm size
 color: blue
