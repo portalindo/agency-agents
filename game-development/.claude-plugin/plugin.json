@@ -1,0 +1,39 @@
+{
+  "name": "agency-game-development",
+  "description": "Game Development agents from The Agency: 21 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "game-development"
+  ],
+  "agents": [
+    "./blender/blender-addon-engineer.md",
+    "./economy-designer.md",
+    "./game-audio-engineer.md",
+    "./game-designer.md",
+    "./godot/godot-gameplay-scripter.md",
+    "./godot/godot-multiplayer-engineer.md",
+    "./godot/godot-shader-developer.md",
+    "./level-designer.md",
+    "./narrative-designer.md",
+    "./roblox-studio/roblox-avatar-creator.md",
+    "./roblox-studio/roblox-experience-designer.md",
+    "./roblox-studio/roblox-systems-scripter.md",
+    "./technical-artist.md",
+    "./unity/unity-architect.md",
+    "./unity/unity-editor-tool-developer.md",
+    "./unity/unity-multiplayer-engineer.md",
+    "./unity/unity-shader-graph-artist.md",
+    "./unreal-engine/unreal-multiplayer-architect.md",
+    "./unreal-engine/unreal-systems-engineer.md",
+    "./unreal-engine/unreal-technical-artist.md",
+    "./unreal-engine/unreal-world-builder.md"
+  ]
+}

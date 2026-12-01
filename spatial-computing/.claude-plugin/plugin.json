@@ -1,0 +1,24 @@
+{
+  "name": "agency-spatial-computing",
+  "description": "Spatial Computing agents from The Agency: 6 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "spatial-computing"
+  ],
+  "agents": [
+    "./macos-spatial-metal-engineer.md",
+    "./terminal-integration-specialist.md",
+    "./visionos-spatial-engineer.md",
+    "./xr-cockpit-interaction-specialist.md",
+    "./xr-immersive-developer.md",
+    "./xr-interface-architect.md"
+  ]
+}

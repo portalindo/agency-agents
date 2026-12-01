@@ -1,0 +1,301 @@
+{
+  "name": "agency-agents",
+  "owner": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "metadata": {
+    "description": "The Agency: a roster of specialist AI agents, grouped by division. Install a whole division or pick one.",
+    "homepage": "https://github.com/portalindo/agency-agents"
+  },
+  "plugins": [
+    {
+      "name": "agency-academic",
+      "source": "./academic",
+      "description": "Academic: 6 agents. Install only this team.",
+      "category": "academic",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "academic"
+      ]
+    },
+    {
+      "name": "agency-design",
+      "source": "./design",
+      "description": "Design: 10 agents. Install only this team.",
+      "category": "design",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "design"
+      ]
+    },
+    {
+      "name": "agency-engineering",
+      "source": "./engineering",
+      "description": "Engineering: 66 agents. Install only this team.",
+      "category": "engineering",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "engineering"
+      ]
+    },
+    {
+      "name": "agency-finance",
+      "source": "./finance",
+      "description": "Finance: 5 agents. Install only this team.",
+      "category": "finance",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "finance"
+      ]
+    },
+    {
+      "name": "agency-game-development",
+      "source": "./game-development",
+      "description": "Game Development: 21 agents. Install only this team.",
+      "category": "game-development",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "game-development"
+      ]
+    },
+    {
+      "name": "agency-gis",
+      "source": "./gis",
+      "description": "GIS: 13 agents. Install only this team.",
+      "category": "gis",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "gis"
+      ]
+    },
+    {
+      "name": "agency-healthcare",
+      "source": "./healthcare",
+      "description": "Healthcare: 3 agents. Install only this team.",
+      "category": "healthcare",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "healthcare"
+      ]
+    },
+    {
+      "name": "agency-marketing",
+      "source": "./marketing",
+      "description": "Marketing: 37 agents. Install only this team.",
+      "category": "marketing",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "marketing"
+      ]
+    },
+    {
+      "name": "agency-paid-media",
+      "source": "./paid-media",
+      "description": "Paid Media: 7 agents. Install only this team.",
+      "category": "paid-media",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "paid-media"
+      ]
+    },
+    {
+      "name": "agency-product",
+      "source": "./product",
+      "description": "Product: 6 agents. Install only this team.",
+      "category": "product",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "product"
+      ]
+    },
+    {
+      "name": "agency-project-management",
+      "source": "./project-management",
+      "description": "Project Management: 7 agents. Install only this team.",
+      "category": "project-management",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "project-management"
+      ]
+    },
+    {
+      "name": "agency-research",
+      "source": "./research",
+      "description": "Research: 1 agents. Install only this team.",
+      "category": "research",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "research"
+      ]
+    },
+    {
+      "name": "agency-sales",
+      "source": "./sales",
+      "description": "Sales: 9 agents. Install only this team.",
+      "category": "sales",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "sales"
+      ]
+    },
+    {
+      "name": "agency-security",
+      "source": "./security",
+      "description": "Security: 12 agents. Install only this team.",
+      "category": "security",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "security"
+      ]
+    },
+    {
+      "name": "agency-spatial-computing",
+      "source": "./spatial-computing",
+      "description": "Spatial Computing: 6 agents. Install only this team.",
+      "category": "spatial-computing",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "spatial-computing"
+      ]
+    },
+    {
+      "name": "agency-specialized",
+      "source": "./specialized",
+      "description": "Specialized: 59 agents. Install only this team.",
+      "category": "specialized",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "specialized"
+      ]
+    },
+    {
+      "name": "agency-support",
+      "source": "./support",
+      "description": "Support: 6 agents. Install only this team.",
+      "category": "support",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "support"
+      ]
+    },
+    {
+      "name": "agency-testing",
+      "source": "./testing",
+      "description": "Testing: 9 agents. Install only this team.",
+      "category": "testing",
+      "author": {
+        "name": "portalindo",
+        "url": "https://github.com/portalindo"
+      },
+      "homepage": "https://github.com/portalindo/agency-agents",
+      "keywords": [
+        "agents",
+        "subagents",
+        "testing"
+      ]
+    }
+  ]
+}

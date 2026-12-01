@@ -1,0 +1,27 @@
+{
+  "name": "agency-testing",
+  "description": "Testing agents from The Agency: 9 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "testing"
+  ],
+  "agents": [
+    "./testing-accessibility-auditor.md",
+    "./testing-api-tester.md",
+    "./testing-evidence-collector.md",
+    "./testing-performance-benchmarker.md",
+    "./testing-reality-checker.md",
+    "./testing-test-automation-engineer.md",
+    "./testing-test-results-analyzer.md",
+    "./testing-tool-evaluator.md",
+    "./testing-workflow-optimizer.md"
+  ]
+}

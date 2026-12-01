@@ -1,0 +1,25 @@
+{
+  "name": "agency-project-management",
+  "description": "Project Management agents from The Agency: 7 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "project-management"
+  ],
+  "agents": [
+    "./project-management-experiment-tracker.md",
+    "./project-management-jira-workflow-steward.md",
+    "./project-management-meeting-notes-specialist.md",
+    "./project-management-project-shepherd.md",
+    "./project-management-studio-operations.md",
+    "./project-management-studio-producer.md",
+    "./project-manager-senior.md"
+  ]
+}

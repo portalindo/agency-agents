@@ -1,0 +1,24 @@
+{
+  "name": "agency-academic",
+  "description": "Academic agents from The Agency: 6 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "academic"
+  ],
+  "agents": [
+    "./academic-anthropologist.md",
+    "./academic-geographer.md",
+    "./academic-historian.md",
+    "./academic-narratologist.md",
+    "./academic-psychologist.md",
+    "./academic-statistician.md"
+  ]
+}

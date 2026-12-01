@@ -1,0 +1,25 @@
+{
+  "name": "agency-paid-media",
+  "description": "Paid Media agents from The Agency: 7 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "paid-media"
+  ],
+  "agents": [
+    "./paid-media-auditor.md",
+    "./paid-media-creative-strategist.md",
+    "./paid-media-paid-social-strategist.md",
+    "./paid-media-ppc-strategist.md",
+    "./paid-media-programmatic-buyer.md",
+    "./paid-media-search-query-analyst.md",
+    "./paid-media-tracking-specialist.md"
+  ]
+}

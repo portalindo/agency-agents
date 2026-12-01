@@ -1,0 +1,24 @@
+{
+  "name": "agency-support",
+  "description": "Support agents from The Agency: 6 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "support"
+  ],
+  "agents": [
+    "./support-analytics-reporter.md",
+    "./support-executive-summary-generator.md",
+    "./support-finance-tracker.md",
+    "./support-infrastructure-maintainer.md",
+    "./support-legal-compliance-checker.md",
+    "./support-support-responder.md"
+  ]
+}

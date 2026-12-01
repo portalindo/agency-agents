@@ -1,0 +1,19 @@
+{
+  "name": "agency-research",
+  "description": "Research agents from The Agency: 1 specialist subagents.",
+  "author": {
+    "name": "portalindo",
+    "url": "https://github.com/portalindo"
+  },
+  "homepage": "https://github.com/portalindo/agency-agents",
+  "repository": "https://github.com/portalindo/agency-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "research"
+  ],
+  "agents": [
+    "./research-synthesist.md"
+  ]
+}
